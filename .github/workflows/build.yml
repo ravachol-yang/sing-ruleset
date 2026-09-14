@@ -113,7 +113,7 @@ jobs:
           {
             echo "# rule-set (generated)"
             echo
-            echo "Built from \`src/\` on \`main\` by CI. Do not edit by hand."
+            echo "Built from \`src/\` on \`master\` by CI. Do not edit by hand."
             echo
             echo "_$(date -u +%Y-%m-%dT%H:%M:%SZ)_"
           } > README.md
