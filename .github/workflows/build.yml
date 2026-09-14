@@ -2,7 +2,7 @@ name: build rule-set
 
 on:
   push:
-    branches: [main]
+    branches: [master]
     paths:
       - "src/**"
       - ".github/workflows/build.yml"
