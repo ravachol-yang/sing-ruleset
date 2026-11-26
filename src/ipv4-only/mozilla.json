@@ -4,7 +4,8 @@
         {
             "domain_suffix": [
                 "mozgcp.net",
-                "mozaws.net"
+                "mozaws.net",
+                "connect.mozilla.org"
             ]
         }
     ]
