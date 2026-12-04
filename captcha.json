@@ -1,0 +1,27 @@
+{
+  "version": 5,
+  "rules": [
+    {
+      "domain": [
+        "wiki.debian.org"
+      ]
+    },
+    {
+      "domain": [
+        "www.merriam-webster.com"
+      ]
+    },
+    {
+      "domain": [
+        "namu.wiki",
+        "en.namu.wiki"
+      ]
+    },
+    {
+      "domain": [
+        "ip.skk.moe",
+        "blog.skk.moe"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "version": 5,
+  "rules": [
+    {
+      "domain_suffix": [
+        "mozgcp.net",
+        "mozaws.net",
+        "connect.mozilla.org"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+    "version": 2,
+    "rules": [
+        {
+            "domain": [
+                "ip.skk.moe",
+                "blog.skk.moe"
+            ]
+        }
+    ]
+}
